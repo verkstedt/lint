@@ -162,8 +162,9 @@ editor’s TypeScript at `node_modules/@typescript/old` (TypeScript 6)
 or `node_modules/@typescript/native` (TypeScript 7) instead.
 
 > [!NOTE]
-> _TODO_ When [`typescript-eslint` version with TypeScript 7](https://github.com/typescript-eslint/typescript-eslint/pull/12803)
-> support ships, remove this section.
+> _TODO_ When we update to `typescript-eslint` with
+> [TS7 support](https://github.com/typescript-eslint/typescript-eslint/issues/10940),
+> remove this section.
 >
 > <!--
 > Also update this repo’s devDependencies to use just "typescript" instead
